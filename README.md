@@ -15,7 +15,7 @@
 | Layer | Technologies |
 | :--- | :--- |
 | **AI & Agent Systems** | LLM APIs (Gemini, Claude), MCP (Model Context Protocol), Agent Skills (`SKILL.md`), Context Engineering, Evals |
-| **Backend & Data** | Python, Node.js, FastAPI, REST APIs, Supabase, PostgreSQL |
+| **Backend & Data** | Python, Node.js, Supabase, PostgreSQL |
 | **Frontend** | TypeScript, React, Next.js, HTML/CSS, Tailwind CSS |
 | **Tooling & Workflow** | Git, GitHub, CLI Automation, Docker |
 
